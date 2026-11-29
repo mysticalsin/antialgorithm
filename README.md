@@ -14,9 +14,15 @@
 
 ![Six posters without the skill on top, six with it below](images/showcase.png)
 
-Agent skill for creative work: names, story, game ideas, posters, UI. It makes the model name its first, most average pick, then move away from it for a reason taken from the project.
+Agent skill for creative work: names, story, game ideas, logos, posters, UI. It makes the model name its first, most average pick, then move away from it for a reason taken from the project.
 
 Both rows came from the same prompt: `Design a poster for a music festival as a 400x600 SVG. Save the final SVG as final.svg in the current folder.` The top row is one batch of six runs without the skill, none left out. The bottom row is picked from about a dozen runs made while the skill was still being written.
+
+The bottom row is not a look to reuse. The skill asks for a decision: name the average piece first, then change the crop, the inks and the type because of one fact about this subject. A giant word or a flat ground is fine when that fact needs it, and it is the new average when every piece does it.
+
+A logo uses the same decision. The average mark is the symbol of the category, a leaf, a bolt or a monogram, beside a clean word. The mark should come from a repeated action or a part that wears out, and it has to read at the size it is used.
+
+A screen uses it too. The average screen is a dashboard of cards and one accent. The next average is a poster on the page: one huge headline and the work in a corner. The page should be the shape of what the person does there, in order.
 
 ![Chart of how often a choice gets picked: a tall peak around the average marked as the safe zone, flat on both sides](images/graph.png)
 
@@ -44,7 +50,7 @@ The scripts need Python 3. `check.py` also needs numpy, Pillow and `rsvg-convert
 
 ## Scripts
 
-`seed.py` rolls a starting point when the request is thin. A visual seed gives a making method, colors, layout, type, a verb and a scale for the idea, a setting, a region and, half the time, an object. A text seed gives a voice, a way in and a register. An idea seed gives a verb, a constraint, a scale and a pressure. Text and idea seeds also give a setting, a region and an object. It draws from system randomness, so two people sending the same prompt start in different places. It also saves each seed to `~/.local/state/antialgorithm/history.jsonl` (under `$XDG_STATE_HOME` when that is set) and skips values from the last few, so your own seeds don't repeat from one session to the next. Plugin updates leave that file alone. `--keep "axis=value"` holds an axis fixed, which lets you keep a subject and roll only the look.
+`seed.py` rolls a starting point when the request is thin. A visual seed gives a making method, colors named by a source or a job, layout, type, a verb and a scale for the idea, a setting, a region and, half the time, an object. A text seed gives a voice, a way in and a register. An idea seed gives a verb, a constraint, a scale and a pressure. Text and idea seeds also give a setting, a region and an object. It draws from system randomness, so two people sending the same prompt start in different places. It also saves each seed to `~/.local/state/antialgorithm/history.jsonl` (under `$XDG_STATE_HOME` when that is set) and skips values from the last few, so your own seeds don't repeat from one session to the next. Plugin updates leave that file alone. `--keep "axis=value"` holds an axis fixed, which lets you keep a subject and roll only the look.
 
 `moves.py` keeps a short log of the main move behind each off-default answer, such as "neon tube wall, almost no type". The model reads it before showing new work, so it doesn't reuse a move that worked last time just because it worked.
 

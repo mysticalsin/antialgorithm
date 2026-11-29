@@ -1,16 +1,28 @@
 # antialgorithm: visuals
 
-Read this with SKILL.md for any piece made to be looked at: posters, covers, promo images, page layouts, icons, SVG work. The rules in SKILL.md still hold.
+Read this with SKILL.md for any piece made to be looked at: posters, covers, promo images, page layouts, icons, logos, SVG work. The rules in SKILL.md still hold.
 
 Do not use the look that a tool or a model would produce with no instructions. If the palette, layout, lighting, pose or framing is what you would get from a plain prompt, it is the default.
 
-Pick the look from the subject itself: its material, its place, its time, its mood. Let one strong decision lead and keep the rest in its service, instead of many safe decisions that cancel each other.
+## Name the decision
+
+Before you draw, say three lines to yourself. Do not show them:
+
+1. The default. The layout, the palette and the type a plain prompt would give for this subject, in one line.
+2. The fact. One physical fact of this subject: how a person holds it, sees it, pays for it, waits for it, wears it or finds it broken. A mood word is not a fact. Bold, calm, premium and playful are mood words.
+3. The decision. What that fact does to the crop, the scale, the number of inks and what is cut off.
+
+A decision that could move to another subject and still work is a style. Drop it and use the fact. One decision leads. The rest of the piece serves it.
+
+Count the inks. Two or three is the usual number. More only when the method really prints more. Give each ink one job: the ground, the thing, the warning, the small data. An ink with no job is decoration.
+
+Say where the piece is seen from: across a street, on a shirt, at arm's length, on a machine in a queue. The largest type has to work from there. The smallest type has to work from the closer distance where someone actually reads it.
 
 Do not center, balance and smooth it all by habit. Balance is a choice, not a starting point.
 
 The method marks below are for posters, covers, promo images and other pieces made to be looked at. They do not apply to:
 
-- Interfaces get their own section at the end of this file.
+- Interfaces and logos get their own sections below.
 - Pixel art and block models: when another skill or tool owns how they are drawn, use this skill only to choose the subject, palette and composition.
 
 A new subject is not enough. AI images are known by their finish, not by their topic. The finish is: smooth gradients, soft glow, perfect geometry, tiles that repeat with no change, clean edges on all shapes, even spacing, one default font, and the same polish on all parts. If the image has this finish, it looks made by AI whatever it shows.
@@ -46,13 +58,23 @@ Let text be part of the image, not labels placed on top of it. Choose the type f
 
 Leave out what has no job. A decorative shape, glow, frame or icon that only fills space is a sign of the default.
 
+## Logos and marks
+
+A logo's first pick is the symbol of its category beside a clean wordmark: a leaf, a drop, a bolt, a mountain, a speech bubble, or a monogram of the initials. The second pick is that same mark with rounder corners, or the name in a wide geometric sans with empty space around it.
+
+Build the mark from a repeated action, or from a part that wears out, not from the category. It has to be recognized at the size it is used: a stamp, a favicon, a sign read from a queue. Draw it as one flat shape in one ink. If it needs a gradient, a shadow or a caption before anyone knows what it is, it is an illustration, and the mark is still missing.
+
 ## Interfaces
 
-An app screen, dashboard, web page or game HUD has a default shell, and that shell gives it away faster than its colors: a top bar with search, bell and avatar, a sidebar, a row of stat cards, rounded panels in a grid, chips, progress bars, a table and one accent color on a dark or white ground. A new subject poured into this shell still reads as a template. Change all three layers, not one:
+An app screen, dashboard, web page or game HUD has a default shell, and that shell gives it away faster than its colors: a top bar with search, bell and avatar, a sidebar, a row of stat cards, rounded panels in a grid, chips, progress bars, a table, a soft shadow on every card, and one accent color on a dark or white ground. A new subject poured into this shell still reads as a template.
 
-1. Layout from the subject. Find the one question the user opens the screen to answer, and let the whole page be the shape of that answer. A schedule app can be the day itself, one pixel per minute across the full width. A tool about a place can be the place. Cards, tables and panels come back only when this case needs them.
-2. A method that carries the data. Take the method from a visual seed or the subject, then let its own physics show the states: light and dark, ink and paper, worn and new, on and off. If a state could be swapped for any color without losing meaning, the method is only paint.
-3. Type and color with poster scale. One huge stacked statement and huge markers next to small exact data. Take the colors from a place at a set hour or from the subject's material, and let them mean something, such as the hour, the zone or the state, instead of one accent on gray.
+The second shell is the poster pasted onto the screen: one huge stacked headline, one accent, large empty margins, and the real work pushed into a corner. That is also a template. Name it, and leave it unless this screen is read like a poster, from across a room, or the huge word is the control.
+
+Change all three layers, not one:
+
+1. Layout from the repeated action. Watch the hand, in order: scan a list, compare two things, wait, mark one done, find the one that is late. The page is the shape of that sequence. A comparison is two columns that share one ruler. A queue is a stack whose top item is the only large thing. A day can be the day, one pixel per minute across the full width. A tool about a place can be the place. Cards, tables and panels come back only when each one is a thing the user picks up.
+2. A method that carries the data. Take the method from a visual seed or the subject, then let its own physics show the states: the ink for not yet, the ink for done, the mark for blocked. If a state could be swapped for any color without losing meaning, the method is only paint.
+3. Type at the distance the screen is used. One size for the thing the user opened the screen to read, one size for the exact data, and no size in between used as decoration. A huge word is right when the screen is read from far away or the word is the control. It is not the way to make a screen look designed. Take the colors from a place at a set hour or from the subject's material, and let each color mean the hour, the zone or the state.
 
 The method may own the surface, the ground and the big shapes. It never owns the working parts: data lines up with its axis, labels sit inside their areas, buttons are plain and pressable, and small text stays readable on whatever is behind it. Roughness, texture and silhouettes go behind or below the data, never through it.
 
@@ -61,3 +83,13 @@ When the subject is already set, by the user or by an idea seed, roll a visual s
 If a standing rule of the user limits the look, such as a gray-only interface rule, follow it, and when the result comes back as flat or plain, say which rule shaped it. Lift the rule for one piece only when the user asks for the thing it forbids, and say so.
 
 `check.py` judges text size against the image side, which suits posters. A 1440 px screen has normal 12 px labels, so run it with `--min-text 0.6` for interfaces. With many labels it takes minutes, so run it in the background.
+
+## Examples
+
+These show the shape of a choice. Copying their look is the new default. Take the shape, then use a fact from the project in front of you.
+
+A poster for a night bus route. The default is a dark sky, a moon, the route name in tall type and a bus seen from the side. The fact is that the rider reads the route number through the window, and the number is the only thing that has to be right. The decision is the number, larger than the poster and cut by the window edge, with the stops in the type of a printed timetable. Two inks: the night outside the glass, and the lit number. No moon and no skyline.
+
+A screen for a repair queue. The default is four stat cards and a table of tickets. The fact is that the counter asks which job is ready and the mechanic asks which job is blocking a bay. The decision is one row per bay. The ready job uses the color of a finished part. The blocked job is marked by the part that is missing. The number of waiting jobs stays small, because the room is already full. No stat cards.
+
+A mark for a ferry. The default is a wave or an anchor beside the name. The fact is that the ramp never sits flush with the deck, and that gap is what the crew watches. The decision is that gap, as one flat shape in one ink, readable from the queue. No wave.
