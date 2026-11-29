@@ -1,6 +1,6 @@
 ---
 name: antialgorithm
-description: 'Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the agent: ideas, names, story, game mechanics, visual style, color, poster or page layout, app or web interface design, composition, slogans, titles, taglines, creative copy. Not for code identifiers, bug fixes, choices the user already made, or texts whose form the user''s standing rules already set, such as a README, a store page, a commit message, release notes or license text. Also use when the user says "too generic", "boring", "typical AI", "too safe", "cliche", "average", "seen it before".'
+description: 'Stops the safe, average, comfortable pick that AI reaches for first. Use when a creative choice is left open to the agent: ideas, names, story, game mechanics, visual style, color, poster or page layout, logos and marks, app or web interface design, composition, slogans, titles, taglines, creative copy. Not for code identifiers, bug fixes, choices the user already made, or texts whose form the user''s standing rules already set, such as a README, a store page, a commit message, release notes or license text. Also use when the user says "too generic", "boring", "typical AI", "too safe", "cliche", "average", "seen it before".'
 ---
 
 # antialgorithm
@@ -59,7 +59,7 @@ This list covers the marks that come from picking the default. To clean the rest
 
 ## Visuals
 
-For any visual work, read `visuals.md` in this skill's folder before you start. It covers the look, the method and its marks, the hand in the geometry, interfaces such as app screens and dashboards, and the `rough.py` and `check.py` scripts.
+For any visual work, including a logo or a mark, read `visuals.md` in this skill's folder before you start. It covers the decision, the look, the method and its marks, the hand in the geometry, logos, interfaces such as app screens and dashboards, and the `rough.py` and `check.py` scripts.
 
 ## Ideas, names and design
 
@@ -69,6 +69,8 @@ When you give options, make them different in kind, not small variations of one 
 
 Give one recommendation and the reason for it. Do not hide behind a long neutral list.
 
+For a poster, a logo, a page or a screen, the move is a fact about this case, said as a decision: what is cropped, how many inks and what each one does, and where the piece is seen from. `visuals.md` has the steps and three examples of that shape. Do not reuse an example's look.
+
 ## The escape becomes a default
 
 This skill makes its own habits. An escape that worked once turns into the new safe pick if you use it again. Watch for these and do not reach for them by reflex:
@@ -77,6 +79,9 @@ This skill makes its own habits. An escape that worked once turns into the new s
 - The same small palette, the same paper, the same texture, the same wobbly line from one piece to the next.
 - Made-up names that all come from one stock: sea and tide words, old trades, rope and salt, small English towns. Take names from the way the people who live there name things, not from a list of objects found in the place.
 - A cream, beige or off-white ground. Take the ground from the subject: its night, its wall, its water, its screen.
+- A giant word cropped by the edge, used because it looks designed, when the word is not what someone has to read from far away.
+- A logo that is the symbol of the category: a leaf, a drop, a bolt, a mountain, a bubble, or a monogram.
+- A screen that left the dashboard and became a poster: one huge headline, one accent, empty margin, and the work in a corner.
 - Exact times, dates and numbers used only to look concrete.
 - A clever frame borrowed from another domain, such as a table, a map, a form or a schedule, laid over the subject.
 - A small numbered label in the corner and a dry joke in the fine print.

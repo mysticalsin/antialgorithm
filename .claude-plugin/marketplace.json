@@ -9,7 +9,7 @@
     {
       "name": "antialgorithm",
       "source": "./",
-      "description": "Steers the model away from its first, most average pick in creative work: names, copy, story, game ideas, posters, UI."
+      "description": "Steers the model away from its first, most average pick in creative work: names, copy, story, game ideas, logos, posters, UI."
     }
   ]
 }

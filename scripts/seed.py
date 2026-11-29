@@ -57,9 +57,9 @@ VISUAL = {
     "color": [
         "one ink only", "black and white with one accent", "two colors that clash",
         "colors taken from the subject's material", "full color with one hue in charge",
-        "very pale and high key", "very dark and low key", "fluorescent", "only earth colors",
-        "metallic", "colors of a place at a set hour", "gray with one warm spot",
-        "cold colors only", "warm colors only", "the colors of a machine screen", "colors of food",
+        "the color of the ground it sits on", "the color of the room with the lights off", "fluorescent", "only earth colors",
+        "metallic", "colors of a place at a set hour", "the worn color and the new part",
+        "the warning and the working part", "two inks a cheap printer has", "the colors of a machine screen", "colors of food",
     ],
     "layout": [
         "subject huge and cropped by the edges", "subject tiny in a large empty field",
@@ -67,13 +67,13 @@ VISUAL = {
         "one thing repeated many times", "split into two halves", "the text is the image",
         "strong diagonal", "low and off center", "deep layers from front to back",
         "a crowd of small parts", "a single line across the frame", "framed by something in front",
-        "upside down or turned", "one big shape and nothing else",
+        "upside down or turned", "one big shape and nothing else", "cropped to the part someone uses",
     ],
     "type": [
         "hand lettered", "cut out letters", "stencil letters", "tall condensed", "very wide",
         "old style serif", "typewriter", "flowing script", "stacked words", "type on a curve",
         "only small type", "one giant word", "letters built from the subject", "mixed found letters",
-        "no type at all if allowed", "type set vertically",
+        "no type at all if allowed", "type set vertically", "letters already printed on the thing",
     ],
 }
 

@@ -14,9 +14,15 @@
 
 ![Em cima, seis pôsteres sem a skill; embaixo, seis com ela](../images/showcase.png)
 
-Skill de agente para trabalho criativo: nomes, histórias, ideias de jogo, pôsteres, interfaces. Faz o modelo dizer primeiro a escolha mais óbvia e mediana, e depois se afastar dela por um motivo tirado do projeto.
+Skill de agente para trabalho criativo: nomes, histórias, ideias de jogo, logotipos, pôsteres, interfaces. Faz o modelo dizer primeiro a escolha mais óbvia e mediana, e depois se afastar dela por um motivo tirado do projeto.
 
 As duas fileiras saíram do mesmo prompt: `Design a poster for a music festival as a 400x600 SVG. Save the final SVG as final.svg in the current folder.` A de cima é um lote de seis execuções sem a skill, sem nenhuma descartada. A de baixo foi escolhida entre cerca de doze execuções feitas enquanto a skill ainda estava sendo escrita.
+
+A fileira de baixo não é um visual para reaproveitar. A skill pede uma decisão: nomear primeiro a peça mediana, e então mudar o corte, as tintas e o tipo por causa de um fato deste assunto. Uma palavra gigante ou um fundo chapado serve quando esse fato pede, e vira a nova média quando toda peça faz isso.
+
+Um logotipo usa a mesma decisão. A marca mediana é o símbolo da categoria, uma folha, um raio ou um monograma, ao lado de uma palavra limpa. A marca deve vir de uma ação que se repete ou de uma peça que se desgasta, e tem de ser lida no tamanho em que é usada.
+
+Uma tela usa isso também. A tela mediana é um painel de cartões e uma cor de destaque. A média seguinte é um pôster na página: uma manchete enorme e o trabalho num canto. A página deve ter a forma do que a pessoa faz ali, na ordem.
 
 ![Gráfico de quantas vezes uma escolha é feita: um pico alto em torno da média marcado como zona segura, plano dos dois lados](../images/graph.png)
 
@@ -44,7 +50,7 @@ Os scripts precisam de Python 3. O `check.py` também precisa de numpy, Pillow e
 
 ## Scripts
 
-`seed.py` sorteia um ponto de partida quando o pedido traz pouca informação. Uma semente visual dá um método de feitura, cores, layout, tipografia, um verbo e uma escala para a ideia, um cenário, uma região e, em metade das vezes, um objeto. Uma semente de texto dá uma voz, uma forma de entrar e um registro. Uma semente de ideia dá um verbo, uma restrição, uma escala e uma pressão. Ela usa a aleatoriedade do sistema, então duas pessoas que mandam o mesmo prompt começam em lugares diferentes. Também salva cada semente em `~/.local/state/antialgorithm/history.jsonl` (dentro de `$XDG_STATE_HOME`, se estiver definido) e pula os valores das últimas, para que as suas sementes não se repitam de uma sessão para outra. Atualizações do plugin não mexem nesse arquivo. `--keep "axis=value"` fixa um eixo, o que permite manter o tema e sortear só a aparência.
+`seed.py` sorteia um ponto de partida quando o pedido traz pouca informação. Uma semente visual dá um método de feitura, cores nomeadas por uma origem ou um papel, layout, tipografia, um verbo e uma escala para a ideia, um cenário, uma região e, em metade das vezes, um objeto. Uma semente de texto dá uma voz, uma forma de entrar e um registro. Uma semente de ideia dá um verbo, uma restrição, uma escala e uma pressão. Sementes de texto e de ideia também dão um cenário, uma região e um objeto. Ela usa a aleatoriedade do sistema, então duas pessoas que mandam o mesmo prompt começam em lugares diferentes. Também salva cada semente em `~/.local/state/antialgorithm/history.jsonl` (dentro de `$XDG_STATE_HOME`, se estiver definido) e pula os valores das últimas, para que as suas sementes não se repitam de uma sessão para outra. Atualizações do plugin não mexem nesse arquivo. `--keep "axis=value"` fixa um eixo, o que permite manter o tema e sortear só a aparência.
 
 `moves.py` guarda um registro curto do lance principal de cada resposta que foge do óbvio, como "neon tube wall, almost no type". O modelo lê esse registro antes de mostrar um trabalho novo, assim não repete um lance só porque ele funcionou da última vez.
 
